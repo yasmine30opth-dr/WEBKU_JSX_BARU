@@ -1,0 +1,43 @@
+.wadah-utama {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: "Poppin", sans-serif;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.daftar-baju {
+  text-align: center;
+  color: #333;
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+.baju-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+.baju-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.baju-card h2 {
+  font-family: 28px;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.baju-card p {
+  font-size: 20px;
+  color: #e74c3c;
+  font-weight: bold;
+  margin: 0;
+}
